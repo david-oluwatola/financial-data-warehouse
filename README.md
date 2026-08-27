@@ -403,3 +403,4 @@ Potential future extensions to the project include:
 ## Disclaimer
 
 This project is a **portfolio demonstration of SQL and data warehouse schema design**. All sample data is synthetic and is not intended to represent real financial information or real individuals or organizations.
+# financial-data-warehouse
